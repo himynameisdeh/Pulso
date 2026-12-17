@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.16 — 16/12/2026
+
+- Nota de saúde do PC, programas que iniciam com o Windows, limpeza, bateria do notebook, ping contínuo, resumo por jogo, ficha do PC, testes rápidos (monitor, teclado, mouse, microfone), ajuda "?" em cada tela e modo econômico.
+
 # Pulso 2.15 — 23/11/2026
 
 - Gargalo agora mostra o frametime (tempo de cada quadro), o 1% low, o 0,1% low e as travadinhas por minuto; o 1% low também aparece na mini janela dos jogos e no celular.

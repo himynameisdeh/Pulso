@@ -1,7 +1,7 @@
 {
-  "version": "2.15",
-  "sha256": "d388ef34804110bbcce3efb2958ce746812f364d63d37a8b9936f0c721da6b4a",
-  "notes": "Gargalo agora mostra o frametime (tempo de cada quadro), o 1% low, o 0,1% low e as travadinhas por minuto; o 1% low também aparece na mini janela dos jogos e no celular.\nNovo Teste de estabilidade: deixa processador e placa de vídeo no máximo por 5 a 30 minutos e diz se o PC é estável, se esquenta demais ou se perde desempenho pelo calor.",
-  "date": "2026-11-23",
-  "sig": "E5C1w4RynDwe4bFVLZkVzARL0Bin7T5baSZ8O2IDoFU7AF4quZPMm3Cd8S3pLMNMHL3vc71xonCWn5wkqnaqCQ=="
+  "version": "2.16",
+  "sha256": "0e651b7f47427177c62ad6c6261a0b463722f2a001b7f9e818008359329ac0f5",
+  "notes": "Nota de saúde do PC, programas que iniciam com o Windows, limpeza, bateria do notebook, ping contínuo, resumo por jogo, ficha do PC, testes rápidos (monitor, teclado, mouse, microfone), ajuda \"?\" em cada tela e modo econômico.",
+  "date": "2026-12-16",
+  "sig": "EKxQYnoZU/mhMZuvTMlDa/ADlc2CM2S6b0bgwB0RhVXfDRMP77KIy+8mPsmZx7vVaNBCdGWgmgQhb7WMXktaAA=="
 }
