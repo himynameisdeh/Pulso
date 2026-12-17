@@ -4,6 +4,10 @@
 
 - Visual novo: Visão geral em painel (nota de saúde grande, internet, ping, espaço livre, último jogo e um cartão por peça com medidor e gráfico dos últimos 2 minutos), menu lateral que recolhe só com ícones, temas com mais personalidade (Cyberpunk, Neon, 8 bit) e tela de boas-vindas na primeira vez.
 
+**🇺🇸** New look: dashboard-style Overview (big health score, internet, ping, free space, last game and a card per component with a gauge and a 2-minute chart), a side menu that collapses to icons, themes with more personality (Cyberpunk, Neon, 8 bit) and a welcome screen on first run.
+
+**🇪🇸** Nuevo diseño: Resumen tipo panel (nota de salud grande, internet, ping, espacio libre, último juego y una tarjeta por componente con medidor y gráfico de 2 minutos), menú lateral que se recoge en iconos, temas con más personalidad (Cyberpunk, Neon, 8 bit) y pantalla de bienvenida la primera vez.
+
 # Pulso 2.16 — 16/12/2026
 
 - Nota de saúde do PC, programas que iniciam com o Windows, limpeza, bateria do notebook, ping contínuo, resumo por jogo, ficha do PC, testes rápidos (monitor, teclado, mouse, microfone), ajuda "?" em cada tela e modo econômico.
