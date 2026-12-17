@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.17 — 17/12/2026
+
+- Visual novo: Visão geral em painel (nota de saúde grande, internet, ping, espaço livre, último jogo e um cartão por peça com medidor e gráfico dos últimos 2 minutos), menu lateral que recolhe só com ícones, temas com mais personalidade (Cyberpunk, Neon, 8 bit) e tela de boas-vindas na primeira vez.
+
 # Pulso 2.16 — 16/12/2026
 
 - Nota de saúde do PC, programas que iniciam com o Windows, limpeza, bateria do notebook, ping contínuo, resumo por jogo, ficha do PC, testes rápidos (monitor, teclado, mouse, microfone), ajuda "?" em cada tela e modo econômico.

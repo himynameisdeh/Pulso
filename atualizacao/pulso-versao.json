@@ -1,7 +1,7 @@
 {
-  "version": "2.16",
-  "sha256": "0e651b7f47427177c62ad6c6261a0b463722f2a001b7f9e818008359329ac0f5",
-  "notes": "Nota de saúde do PC, programas que iniciam com o Windows, limpeza, bateria do notebook, ping contínuo, resumo por jogo, ficha do PC, testes rápidos (monitor, teclado, mouse, microfone), ajuda \"?\" em cada tela e modo econômico.",
-  "date": "2026-12-16",
-  "sig": "EKxQYnoZU/mhMZuvTMlDa/ADlc2CM2S6b0bgwB0RhVXfDRMP77KIy+8mPsmZx7vVaNBCdGWgmgQhb7WMXktaAA=="
+  "version": "2.17",
+  "sha256": "46706596fb20950e8d6db68f19ec7857b460c1d60897494d5f7ddf8f789e7a9e",
+  "notes": "Visual novo: Visão geral em painel (nota de saúde grande, internet, ping, espaço livre, último jogo e um cartão por peça com medidor e gráfico dos últimos 2 minutos), menu lateral que recolhe só com ícones, temas com mais personalidade (Cyberpunk, Neon, 8 bit) e tela de boas-vindas na primeira vez.",
+  "date": "2026-12-17",
+  "sig": "IVS/STptdUKutRyqsoUdrd1xK0X7iJiIjfytskeqAn4OabppZElpPrlqHBr++Btz2KdNKKZAM/OjelfqJDkeAg=="
 }
