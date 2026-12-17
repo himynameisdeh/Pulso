@@ -4,6 +4,10 @@
 
 - Nota de saúde do PC, programas que iniciam com o Windows, limpeza, bateria do notebook, ping contínuo, resumo por jogo, ficha do PC, testes rápidos (monitor, teclado, mouse, microfone), ajuda "?" em cada tela e modo econômico.
 
+**🇺🇸** PC health score, startup programs, junk cleanup, laptop battery, continuous ping, per-game summary, PC spec card, quick tests (monitor, keyboard, mouse, microphone), a "?" help button on every screen and power-saving mode.
+
+**🇪🇸** Nota de salud del PC, programas que inician con Windows, limpieza, batería del portátil, ping continuo, resumen por juego, ficha del PC, pruebas rápidas (monitor, teclado, ratón, micrófono), ayuda "?" en cada pantalla y modo económico.
+
 # Pulso 2.15 — 23/11/2026
 
 - Gargalo agora mostra o frametime (tempo de cada quadro), o 1% low, o 0,1% low e as travadinhas por minuto; o 1% low também aparece na mini janela dos jogos e no celular.
