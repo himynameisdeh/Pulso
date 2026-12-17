@@ -1,7 +1,7 @@
 {
-  "version": "2.17.2",
-  "sha256": "cfe620a783ed20bee4afe4133d84f7a8f675948c68492acabfe319d4888342fc",
-  "notes": "Corrige o FPS que em alguns jogos (ex.: Rainbow Six Siege) aparecia em dobro: agora o Pulso ignora os quadros de teste que o jogo não mostra na tela e os quadros repetidos por overlays, como faz o PresentMon. Vale também para o 1% low, o Gargalo e a mini janela.",
+  "version": "2.18",
+  "sha256": "70dd7f4559551477cd9186aab3826f3b7973a02ac884199738ef2b95cf536ee7",
+  "notes": "9 temas novos: Terminal (verde de tela antiga, com cursor piscando), Racing (fibra de carbono e números de painel), Vaporwave (rosa e azul com grade no horizonte), Oceano profundo (brilho de água-viva), Lava (os medidores esquentam de cor com o uso), Tático (cantos de mira e grade de radar), Alto contraste (letras maiores e bordas grossas), Monocromático (só preto e branco) e Alvinegro. Cada um com seu ícone perto do relógio.",
   "date": "2026-12-17",
-  "sig": "OZyr0M38WHE8cOn7wverrvq2y/SntCZRkgeHvp+yXWloP4a+3duAf7DqPNUihc9qD8DlxzNYlnZOoysAIUcSDA=="
+  "sig": "upEyLZ8VUauLPeBEq7GElR0AWYY9dKMX0nbwZ54ePCbdDRw53d1calQ5zbmRbs+cPUIOj12iqrDRiuepde9aCg=="
 }

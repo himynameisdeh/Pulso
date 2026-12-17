@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.18 — 17/12/2026
+
+- 9 temas novos: Terminal (verde de tela antiga, com cursor piscando), Racing (fibra de carbono e números de painel), Vaporwave (rosa e azul com grade no horizonte), Oceano profundo (brilho de água-viva), Lava (os medidores esquentam de cor com o uso), Tático (cantos de mira e grade de radar), Alto contraste (letras maiores e bordas grossas), Monocromático (só preto e branco) e Alvinegro. Cada um com seu ícone perto do relógio.
+
 # Pulso 2.17.2 — 17/12/2026
 
 - Corrige o FPS que em alguns jogos (ex.: Rainbow Six Siege) aparecia em dobro: agora o Pulso ignora os quadros de teste que o jogo não mostra na tela e os quadros repetidos por overlays, como faz o PresentMon. Vale também para o 1% low, o Gargalo e a mini janela.
