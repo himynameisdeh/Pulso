@@ -4,6 +4,10 @@
 
 - Corrige o FPS que em alguns jogos (ex.: Rainbow Six Siege) aparecia em dobro: agora o Pulso ignora os quadros de teste que o jogo não mostra na tela e os quadros repetidos por overlays, como faz o PresentMon. Vale também para o 1% low, o Gargalo e a mini janela.
 
+**🇺🇸** Fixes FPS showing doubled in some games (e.g. Rainbow Six Siege): Pulso now ignores test presents that never reach the screen and frames repeated by overlays, like PresentMon does. Also fixes 1% low, Bottleneck and the in-game mini window.
+
+**🇪🇸** Corrige el FPS que en algunos juegos (p. ej. Rainbow Six Siege) aparecía duplicado: ahora Pulso ignora los cuadros de prueba que no llegan a la pantalla y los repetidos por overlays, como hace PresentMon. También corrige el 1% low, el Cuello de botella y la mini ventana.
+
 # Pulso 2.17.1 — 17/12/2026
 
 - Corrige o brilho dos círculos (nota de saúde e medidores) que aparecia cortado reto nos temas Assombrado, Pôr do sol, Neon e Cyberpunk.
