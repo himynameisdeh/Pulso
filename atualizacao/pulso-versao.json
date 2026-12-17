@@ -1,7 +1,7 @@
 {
-  "version": "2.20",
-  "sha256": "96e6dec00c6b5e2feceb0f492d1ce79778d94f1e7ac14860e2c6a35bd7a2d35b",
-  "notes": "Mais fluido: os números rolam até o valor novo em vez de pular, os gráficos viraram curvas suaves, os cartões entram em sequência ao abrir cada tela, os anéis enchem com efeito de mola, e cartões, botões e ícones reagem ao passar o mouse e ao clicar. Ícones do menu novos (Lucide). Tudo isso desliga sozinho se o Windows estiver com \"reduzir animações\" ligado.",
+  "version": "2.20.1",
+  "sha256": "1aec9ace8aa52b25f746afd943cb789e37eb938af25224548ac04fbd026990e1",
+  "notes": "Anéis da Visão geral (nota de saúde e medidores) mais finos.",
   "date": "2026-12-17",
-  "sig": "R4xM6Qrg+BzUUL9CWUyKaI6eMvQBjgtzY+iVYqaUQutCGUJnRSshDckmsNtINzyjN5CfQ/Whs3Iol9A1A9pGDQ=="
+  "sig": "l/zNouVw/iFzEFkfJTotuu15RwsTnftlSYQEyguH8xGD9cSOqr+SuXeoeEpmFvhrL3WibVYRR+VZs/oPVoRVBA=="
 }
