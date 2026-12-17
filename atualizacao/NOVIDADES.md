@@ -4,6 +4,10 @@
 
 - 9 temas novos: Terminal (verde de tela antiga, com cursor piscando), Racing (fibra de carbono e números de painel), Vaporwave (rosa e azul com grade no horizonte), Oceano profundo (brilho de água-viva), Lava (os medidores esquentam de cor com o uso), Tático (cantos de mira e grade de radar), Alto contraste (letras maiores e bordas grossas), Monocromático (só preto e branco) e Alvinegro. Cada um com seu ícone perto do relógio.
 
+**🇺🇸** 9 new themes: Terminal (old green screen with a blinking cursor), Racing (carbon fiber and dashboard numbers), Vaporwave (pink and blue with a horizon grid), Deep ocean (jellyfish glow), Lava (gauges heat up in color with usage), Tactical (crosshair corners and radar grid), High contrast (bigger text and thick borders), Monochrome (black and white only) and Alvinegro (black and white with a touch of red). Each one has its own tray icon.
+
+**🇪🇸** 9 temas nuevos: Terminal (verde de pantalla antigua con cursor parpadeante), Racing (fibra de carbono y números de tablero), Vaporwave (rosa y azul con cuadrícula en el horizonte), Océano profundo (brillo de medusa), Lava (los medidores se calientan de color con el uso), Táctico (esquinas de mira y cuadrícula de radar), Alto contraste (letras más grandes y bordes gruesos), Monocromático (solo blanco y negro) y Alvinegro (blanco y negro con un toque de rojo). Cada uno con su propio icono junto al reloj.
+
 # Pulso 2.17.2 — 17/12/2026
 
 - Corrige o FPS que em alguns jogos (ex.: Rainbow Six Siege) aparecia em dobro: agora o Pulso ignora os quadros de teste que o jogo não mostra na tela e os quadros repetidos por overlays, como faz o PresentMon. Vale também para o 1% low, o Gargalo e a mini janela.
