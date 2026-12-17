@@ -4,6 +4,10 @@
 
 - Tema novo iFruit: visual limpo de vidro fosco, cantos bem arredondados, botões em pílula, anéis coloridos que enchem com efeito de mola e chaves verdes. Fica claro ou escuro sozinho, acompanhando o modo do Windows.
 
+**🇺🇸** New iFruit theme: clean frosted-glass look, very rounded corners, pill buttons, colorful rings that fill with a spring effect and green switches. It turns light or dark on its own, following Windows.
+
+**🇪🇸** Nuevo tema iFruit: aspecto limpio de vidrio esmerilado, esquinas muy redondeadas, botones en píldora, anillos de colores que se llenan con efecto de resorte e interruptores verdes. Se pone claro u oscuro solo, siguiendo el modo de Windows.
+
 # Pulso 2.18.1 — 17/12/2026
 
 - Cada tema ganhou fontes que combinam com ele: Terminal (Share Tech Mono), Racing (Teko e Titillium), Vaporwave (Audiowide), Oceano profundo (Comfortaa e Nunito), Lava (Russo One), Tático (Black Ops One e Rajdhani), Alto contraste (Atkinson Hyperlegible, feita para leitura fácil), Monocromático (Inter), Alvinegro (Bebas Neue e Barlow), Neon (Monoton), Pôr do sol (Righteous), Pop (Fredoka) e Glacial (Exo 2). Todas vêm dentro do programa e funcionam sem internet.
