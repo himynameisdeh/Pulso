@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.18.1 — 17/12/2026
+
+- Cada tema ganhou fontes que combinam com ele: Terminal (Share Tech Mono), Racing (Teko e Titillium), Vaporwave (Audiowide), Oceano profundo (Comfortaa e Nunito), Lava (Russo One), Tático (Black Ops One e Rajdhani), Alto contraste (Atkinson Hyperlegible, feita para leitura fácil), Monocromático (Inter), Alvinegro (Bebas Neue e Barlow), Neon (Monoton), Pôr do sol (Righteous), Pop (Fredoka) e Glacial (Exo 2). Todas vêm dentro do programa e funcionam sem internet.
+
 # Pulso 2.18 — 17/12/2026
 
 - 9 temas novos: Terminal (verde de tela antiga, com cursor piscando), Racing (fibra de carbono e números de painel), Vaporwave (rosa e azul com grade no horizonte), Oceano profundo (brilho de água-viva), Lava (os medidores esquentam de cor com o uso), Tático (cantos de mira e grade de radar), Alto contraste (letras maiores e bordas grossas), Monocromático (só preto e branco) e Alvinegro. Cada um com seu ícone perto do relógio.

@@ -1,7 +1,7 @@
 {
-  "version": "2.18",
-  "sha256": "70dd7f4559551477cd9186aab3826f3b7973a02ac884199738ef2b95cf536ee7",
-  "notes": "9 temas novos: Terminal (verde de tela antiga, com cursor piscando), Racing (fibra de carbono e números de painel), Vaporwave (rosa e azul com grade no horizonte), Oceano profundo (brilho de água-viva), Lava (os medidores esquentam de cor com o uso), Tático (cantos de mira e grade de radar), Alto contraste (letras maiores e bordas grossas), Monocromático (só preto e branco) e Alvinegro. Cada um com seu ícone perto do relógio.",
+  "version": "2.18.1",
+  "sha256": "d5db029433372823fd6dd4655eccc3f6e3f6408234e24e00adc56724a658a09a",
+  "notes": "Cada tema ganhou fontes que combinam com ele: Terminal (Share Tech Mono), Racing (Teko e Titillium), Vaporwave (Audiowide), Oceano profundo (Comfortaa e Nunito), Lava (Russo One), Tático (Black Ops One e Rajdhani), Alto contraste (Atkinson Hyperlegible, feita para leitura fácil), Monocromático (Inter), Alvinegro (Bebas Neue e Barlow), Neon (Monoton), Pôr do sol (Righteous), Pop (Fredoka) e Glacial (Exo 2). Todas vêm dentro do programa e funcionam sem internet.",
   "date": "2026-12-17",
-  "sig": "upEyLZ8VUauLPeBEq7GElR0AWYY9dKMX0nbwZ54ePCbdDRw53d1calQ5zbmRbs+cPUIOj12iqrDRiuepde9aCg=="
+  "sig": "Az32hqhEIiunTjIUsaSA9QFhhNcayfvb6gGDcNa5QJfUKEmSGl2BmV3MeOhOcBGxenhiRdw/v3NH5ynL0wHiAw=="
 }
