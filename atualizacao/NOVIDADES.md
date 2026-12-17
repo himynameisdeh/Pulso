@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.20 — 17/12/2026
+
+- Mais fluido: os números rolam até o valor novo em vez de pular, os gráficos viraram curvas suaves, os cartões entram em sequência ao abrir cada tela, os anéis enchem com efeito de mola, e cartões, botões e ícones reagem ao passar o mouse e ao clicar. Ícones do menu novos (Lucide). Tudo isso desliga sozinho se o Windows estiver com "reduzir animações" ligado.
+
 # Pulso 2.19 — 17/12/2026
 
 - Tema novo iFruit: visual limpo de vidro fosco, cantos bem arredondados, botões em pílula, anéis coloridos que enchem com efeito de mola e chaves verdes. Fica claro ou escuro sozinho, acompanhando o modo do Windows.

@@ -1,7 +1,7 @@
 {
-  "version": "2.19",
-  "sha256": "199c50ba3d596a3e85d2511c691bcf7b6065a2d53aec9552ec8fd36eec77ea2a",
-  "notes": "Tema novo iFruit: visual limpo de vidro fosco, cantos bem arredondados, botões em pílula, anéis coloridos que enchem com efeito de mola e chaves verdes. Fica claro ou escuro sozinho, acompanhando o modo do Windows.",
+  "version": "2.20",
+  "sha256": "96e6dec00c6b5e2feceb0f492d1ce79778d94f1e7ac14860e2c6a35bd7a2d35b",
+  "notes": "Mais fluido: os números rolam até o valor novo em vez de pular, os gráficos viraram curvas suaves, os cartões entram em sequência ao abrir cada tela, os anéis enchem com efeito de mola, e cartões, botões e ícones reagem ao passar o mouse e ao clicar. Ícones do menu novos (Lucide). Tudo isso desliga sozinho se o Windows estiver com \"reduzir animações\" ligado.",
   "date": "2026-12-17",
-  "sig": "Ajt+0oAhPXzwS8rSbNquHNmF85A97MEQy8jXroeREwGC9lHAGKHadVqQwx4qkdvG2ExqSaDfH1CMGh4hKdJ/BA=="
+  "sig": "R4xM6Qrg+BzUUL9CWUyKaI6eMvQBjgtzY+iVYqaUQutCGUJnRSshDckmsNtINzyjN5CfQ/Whs3Iol9A1A9pGDQ=="
 }
