@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.19 — 17/12/2026
+
+- Tema novo iFruit: visual limpo de vidro fosco, cantos bem arredondados, botões em pílula, anéis coloridos que enchem com efeito de mola e chaves verdes. Fica claro ou escuro sozinho, acompanhando o modo do Windows.
+
 # Pulso 2.18.1 — 17/12/2026
 
 - Cada tema ganhou fontes que combinam com ele: Terminal (Share Tech Mono), Racing (Teko e Titillium), Vaporwave (Audiowide), Oceano profundo (Comfortaa e Nunito), Lava (Russo One), Tático (Black Ops One e Rajdhani), Alto contraste (Atkinson Hyperlegible, feita para leitura fácil), Monocromático (Inter), Alvinegro (Bebas Neue e Barlow), Neon (Monoton), Pôr do sol (Righteous), Pop (Fredoka) e Glacial (Exo 2). Todas vêm dentro do programa e funcionam sem internet.

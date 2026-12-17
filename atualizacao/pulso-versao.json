@@ -1,7 +1,7 @@
 {
-  "version": "2.18.1",
-  "sha256": "d5db029433372823fd6dd4655eccc3f6e3f6408234e24e00adc56724a658a09a",
-  "notes": "Cada tema ganhou fontes que combinam com ele: Terminal (Share Tech Mono), Racing (Teko e Titillium), Vaporwave (Audiowide), Oceano profundo (Comfortaa e Nunito), Lava (Russo One), Tático (Black Ops One e Rajdhani), Alto contraste (Atkinson Hyperlegible, feita para leitura fácil), Monocromático (Inter), Alvinegro (Bebas Neue e Barlow), Neon (Monoton), Pôr do sol (Righteous), Pop (Fredoka) e Glacial (Exo 2). Todas vêm dentro do programa e funcionam sem internet.",
+  "version": "2.19",
+  "sha256": "199c50ba3d596a3e85d2511c691bcf7b6065a2d53aec9552ec8fd36eec77ea2a",
+  "notes": "Tema novo iFruit: visual limpo de vidro fosco, cantos bem arredondados, botões em pílula, anéis coloridos que enchem com efeito de mola e chaves verdes. Fica claro ou escuro sozinho, acompanhando o modo do Windows.",
   "date": "2026-12-17",
-  "sig": "Az32hqhEIiunTjIUsaSA9QFhhNcayfvb6gGDcNa5QJfUKEmSGl2BmV3MeOhOcBGxenhiRdw/v3NH5ynL0wHiAw=="
+  "sig": "Ajt+0oAhPXzwS8rSbNquHNmF85A97MEQy8jXroeREwGC9lHAGKHadVqQwx4qkdvG2ExqSaDfH1CMGh4hKdJ/BA=="
 }
