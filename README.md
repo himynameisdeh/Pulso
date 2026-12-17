@@ -12,7 +12,7 @@ O pacote traz o programa, o driver de sensores e o código-fonte. Cada tela do p
 
 Depois disso, o Pulso se atualiza sozinho: quando houver versão nova, aparece o botão **Atualizar** dentro do programa.
 
-Versão atual: **2.17** · [O que mudou](atualizacao/NOVIDADES.md)
+Versão atual: **2.17.1** · [O que mudou](atualizacao/NOVIDADES.md)
 
 ### O que ele mostra
 
@@ -63,7 +63,7 @@ The package includes the program, the sensor driver and the source code. Every s
 
 From then on, Pulso updates itself: when a new version is out, an **Atualizar** (update) button shows up inside the program.
 
-Current version: **2.17** · [What's new](atualizacao/NOVIDADES.md)
+Current version: **2.17.1** · [What's new](atualizacao/NOVIDADES.md)
 
 ### What it shows
 
@@ -116,7 +116,7 @@ El paquete trae el programa, el driver de sensores y el código fuente. Cada pan
 
 A partir de ahí, Pulso se actualiza solo: cuando haya una versión nueva, aparece el botón **Atualizar** (actualizar) dentro del programa.
 
-Versión actual: **2.17** · [Novedades](atualizacao/NOVIDADES.md)
+Versión actual: **2.17.1** · [Novedades](atualizacao/NOVIDADES.md)
 
 ### Qué muestra
 

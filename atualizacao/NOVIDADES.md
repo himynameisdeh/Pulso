@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.17.1 — 17/12/2026
+
+- Corrige o brilho dos círculos (nota de saúde e medidores) que aparecia cortado reto nos temas Assombrado, Pôr do sol, Neon e Cyberpunk.
+
 # Pulso 2.17 — 17/12/2026
 
 - Visual novo: Visão geral em painel (nota de saúde grande, internet, ping, espaço livre, último jogo e um cartão por peça com medidor e gráfico dos últimos 2 minutos), menu lateral que recolhe só com ícones, temas com mais personalidade (Cyberpunk, Neon, 8 bit) e tela de boas-vindas na primeira vez.

@@ -1,7 +1,7 @@
 {
-  "version": "2.17",
-  "sha256": "46706596fb20950e8d6db68f19ec7857b460c1d60897494d5f7ddf8f789e7a9e",
-  "notes": "Visual novo: Visão geral em painel (nota de saúde grande, internet, ping, espaço livre, último jogo e um cartão por peça com medidor e gráfico dos últimos 2 minutos), menu lateral que recolhe só com ícones, temas com mais personalidade (Cyberpunk, Neon, 8 bit) e tela de boas-vindas na primeira vez.",
+  "version": "2.17.1",
+  "sha256": "e0ceb3c1fed7192c6f05d166bff0cd484c09a1e2e5b900c0be8a137ff300b902",
+  "notes": "Corrige o brilho dos círculos (nota de saúde e medidores) que aparecia cortado reto nos temas Assombrado, Pôr do sol, Neon e Cyberpunk.",
   "date": "2026-12-17",
-  "sig": "IVS/STptdUKutRyqsoUdrd1xK0X7iJiIjfytskeqAn4OabppZElpPrlqHBr++Btz2KdNKKZAM/OjelfqJDkeAg=="
+  "sig": "gt+hadndunsp5+Z69m81Sg07nUWk1hnufNAsqu15diWh39CBvYiohFAruEFi40o0FJmzAZi8G8t39KkzFY0rBg=="
 }
