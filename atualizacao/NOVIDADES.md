@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.17.2 — 17/12/2026
+
+- Corrige o FPS que em alguns jogos (ex.: Rainbow Six Siege) aparecia em dobro: agora o Pulso ignora os quadros de teste que o jogo não mostra na tela e os quadros repetidos por overlays, como faz o PresentMon. Vale também para o 1% low, o Gargalo e a mini janela.
+
 # Pulso 2.17.1 — 17/12/2026
 
 - Corrige o brilho dos círculos (nota de saúde e medidores) que aparecia cortado reto nos temas Assombrado, Pôr do sol, Neon e Cyberpunk.
