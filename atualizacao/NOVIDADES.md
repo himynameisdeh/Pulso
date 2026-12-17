@@ -4,6 +4,10 @@
 
 - Mais fluido: os números rolam até o valor novo em vez de pular, os gráficos viraram curvas suaves, os cartões entram em sequência ao abrir cada tela, os anéis enchem com efeito de mola, e cartões, botões e ícones reagem ao passar o mouse e ao clicar. Ícones do menu novos (Lucide). Tudo isso desliga sozinho se o Windows estiver com "reduzir animações" ligado.
 
+**🇺🇸** Smoother: numbers roll to their new value instead of jumping, charts are now smooth curves, cards slide in one after another when a screen opens, rings fill with a spring effect, and cards, buttons and icons react to hover and clicks. New menu icons (Lucide). All of it turns off by itself if Windows has "reduce animations" on.
+
+**🇪🇸** Más fluido: los números ruedan hasta el valor nuevo en vez de saltar, los gráficos son curvas suaves, las tarjetas entran una tras otra al abrir cada pantalla, los anillos se llenan con efecto de resorte, y tarjetas, botones e iconos reaccionan al pasar el ratón y al hacer clic. Iconos del menú nuevos (Lucide). Todo se desactiva solo si Windows tiene activado "reducir animaciones".
+
 # Pulso 2.19 — 17/12/2026
 
 - Tema novo iFruit: visual limpo de vidro fosco, cantos bem arredondados, botões em pílula, anéis coloridos que enchem com efeito de mola e chaves verdes. Fica claro ou escuro sozinho, acompanhando o modo do Windows.
