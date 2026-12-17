@@ -4,6 +4,10 @@
 
 - Corrige o brilho dos círculos (nota de saúde e medidores) que aparecia cortado reto nos temas Assombrado, Pôr do sol, Neon e Cyberpunk.
 
+**🇺🇸** Fixes the glow around the circles (health score and gauges) being cut off straight in the Assombrado, Pôr do sol, Neon and Cyberpunk themes.
+
+**🇪🇸** Corrige el brillo de los círculos (nota de salud y medidores) que aparecía cortado en los temas Assombrado, Pôr do sol, Neon y Cyberpunk.
+
 # Pulso 2.17 — 17/12/2026
 
 - Visual novo: Visão geral em painel (nota de saúde grande, internet, ping, espaço livre, último jogo e um cartão por peça com medidor e gráfico dos últimos 2 minutos), menu lateral que recolhe só com ícones, temas com mais personalidade (Cyberpunk, Neon, 8 bit) e tela de boas-vindas na primeira vez.
