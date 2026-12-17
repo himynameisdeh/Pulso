@@ -4,6 +4,10 @@
 
 - Cada tema ganhou fontes que combinam com ele: Terminal (Share Tech Mono), Racing (Teko e Titillium), Vaporwave (Audiowide), Oceano profundo (Comfortaa e Nunito), Lava (Russo One), Tático (Black Ops One e Rajdhani), Alto contraste (Atkinson Hyperlegible, feita para leitura fácil), Monocromático (Inter), Alvinegro (Bebas Neue e Barlow), Neon (Monoton), Pôr do sol (Righteous), Pop (Fredoka) e Glacial (Exo 2). Todas vêm dentro do programa e funcionam sem internet.
 
+**🇺🇸** Every theme now has fonts that match it: Terminal (Share Tech Mono), Racing (Teko and Titillium), Vaporwave (Audiowide), Deep ocean (Comfortaa and Nunito), Lava (Russo One), Tactical (Black Ops One and Rajdhani), High contrast (Atkinson Hyperlegible, made for easy reading), Monochrome (Inter), Alvinegro (Bebas Neue and Barlow), Neon (Monoton), Sunset (Righteous), Pop (Fredoka) and Glacial (Exo 2). All fonts ship inside the program and work offline.
+
+**🇪🇸** Cada tema tiene ahora fuentes que combinan con él: Terminal (Share Tech Mono), Racing (Teko y Titillium), Vaporwave (Audiowide), Océano profundo (Comfortaa y Nunito), Lava (Russo One), Táctico (Black Ops One y Rajdhani), Alto contraste (Atkinson Hyperlegible, hecha para leer fácil), Monocromático (Inter), Alvinegro (Bebas Neue y Barlow), Neon (Monoton), Pôr do sol (Righteous), Pop (Fredoka) y Glacial (Exo 2). Todas vienen dentro del programa y funcionan sin internet.
+
 # Pulso 2.18 — 17/12/2026
 
 - 9 temas novos: Terminal (verde de tela antiga, com cursor piscando), Racing (fibra de carbono e números de painel), Vaporwave (rosa e azul com grade no horizonte), Oceano profundo (brilho de água-viva), Lava (os medidores esquentam de cor com o uso), Tático (cantos de mira e grade de radar), Alto contraste (letras maiores e bordas grossas), Monocromático (só preto e branco) e Alvinegro. Cada um com seu ícone perto do relógio.
