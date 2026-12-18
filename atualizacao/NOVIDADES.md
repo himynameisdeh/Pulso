@@ -4,6 +4,10 @@
 
 - Saúde dos discos completa (setores ruins, erros, previsão de falha e veredito Bom/Atenção/Ruim), erros de hardware e quedas do driver de vídeo no teste de estabilidade, mini janela dos jogos personalizável, aviso ao conectar pendrive/HD externo/USB, nova tela Otimização (memória em espera e ajustes de jogo do Windows, com Restaurar originais) e nova tela Instalar apps (Chrome, Steam, Discord, 7-Zip, VLC e outros pelo winget).
 
+**🇺🇸** Full disk health (bad sectors, errors, failure prediction and a Good/Warning/Bad verdict), hardware errors and graphics driver crashes in the stability test, customizable in-game mini window, a notice when a USB drive, external HD or USB device is plugged in, a new Optimization screen (standby memory and Windows gaming tweaks, with Restore originals) and a new Install apps screen (Chrome, Steam, Discord, 7-Zip, VLC and more via winget).
+
+**🇪🇸** Salud completa de los discos (sectores dañados, errores, predicción de fallo y veredicto Bueno/Atención/Malo), errores de hardware y caídas del driver de video en la prueba de estabilidad, mini ventana de juegos personalizable, aviso al conectar pendrive, disco externo o USB, nueva pantalla Optimización (memoria en espera y ajustes de juego de Windows, con Restaurar originales) y nueva pantalla Instalar apps (Chrome, Steam, Discord, 7-Zip, VLC y otros con winget).
+
 # Pulso 2.20.1 — 17/12/2026
 
 - Anéis da Visão geral (nota de saúde e medidores) mais finos.
