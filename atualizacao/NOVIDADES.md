@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.21 — 18/12/2026
+
+- Saúde dos discos completa (setores ruins, erros, previsão de falha e veredito Bom/Atenção/Ruim), erros de hardware e quedas do driver de vídeo no teste de estabilidade, mini janela dos jogos personalizável, aviso ao conectar pendrive/HD externo/USB, nova tela Otimização (memória em espera e ajustes de jogo do Windows, com Restaurar originais) e nova tela Instalar apps (Chrome, Steam, Discord, 7-Zip, VLC e outros pelo winget).
+
 # Pulso 2.20.1 — 17/12/2026
 
 - Anéis da Visão geral (nota de saúde e medidores) mais finos.
