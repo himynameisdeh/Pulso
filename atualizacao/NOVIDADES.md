@@ -4,6 +4,10 @@
 
 - 3D refeito: agora só o gabinete, no estilo panorâmico (aquário), com vidro na frente e na lateral sem coluna no canto, 3 ventoinhas embaixo, radiador com 3 ventoinhas na lateral, water cooler, placa de vídeo, memórias e SSD. Sem tremidas (peças que se sobrepunham e sombras que piscavam), luzes mais suaves e câmera de perto olhando cada peça pelo vidro.
 
+**🇺🇸** Redone 3D: now just the case, in a panoramic (aquarium) style with glass on the front and side and no corner pillar, 3 bottom fans, a side radiator with 3 fans, AIO cooler, graphics card, memory and SSD. No more flickering (overlapping parts and blinking shadows), softer lights and close-ups that look at each part through the glass.
+
+**🇪🇸** 3D rehecho: ahora solo el gabinete, estilo panorámico (acuario), con vidrio al frente y al costado sin columna en la esquina, 3 ventiladores abajo, radiador con 3 ventiladores al costado, refrigeración líquida, tarjeta de video, memorias y SSD. Sin parpadeos (piezas superpuestas y sombras que titilaban), luces más suaves y acercamientos que miran cada pieza a través del vidrio.
+
 # Pulso 2.22 — 20/12/2026
 
 - Visão geral em 3D: o seu PC com lateral de vidro no centro, numa mesa com monitor, teclado, mouse e headset, nas cores do tema. As peças brilham conforme a temperatura, as ventoinhas giram conforme o uso e linhas ligam cada cartão à peça. Arraste para girar, role para entrar no PC peça por peça e clique numa peça para abrir os detalhes. Para sozinho durante jogos e com a janela minimizada; dá para desligar em Ajustes > Aparência.
