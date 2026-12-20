@@ -4,6 +4,10 @@
 
 - Visão geral em 3D: o seu PC com lateral de vidro no centro, numa mesa com monitor, teclado, mouse e headset, nas cores do tema. As peças brilham conforme a temperatura, as ventoinhas giram conforme o uso e linhas ligam cada cartão à peça. Arraste para girar, role para entrar no PC peça por peça e clique numa peça para abrir os detalhes. Para sozinho durante jogos e com a janela minimizada; dá para desligar em Ajustes > Aparência.
 
+**🇺🇸** 3D Overview: your PC with a glass side panel in the center, on a desk with monitor, keyboard, mouse and headset, in the theme colors. Parts glow with temperature, fans spin with load and lines link each card to its part. Drag to rotate, scroll to go inside the PC part by part and click a part to open its details. It stops by itself during games and when minimized; it can be turned off in Settings > Appearance.
+
+**🇪🇸** Resumen en 3D: tu PC con panel lateral de vidrio en el centro, sobre una mesa con monitor, teclado, ratón y auriculares, en los colores del tema. Las piezas brillan según la temperatura, los ventiladores giran según el uso y unas líneas unen cada tarjeta con su pieza. Arrastra para girar, desplázate para entrar en el PC pieza por pieza y haz clic en una pieza para ver sus detalles. Se detiene solo durante los juegos y con la ventana minimizada; se puede desactivar en Ajustes > Apariencia.
+
 # Pulso 2.21 — 18/12/2026
 
 - Saúde dos discos completa (setores ruins, erros, previsão de falha e veredito Bom/Atenção/Ruim), erros de hardware e quedas do driver de vídeo no teste de estabilidade, mini janela dos jogos personalizável, aviso ao conectar pendrive/HD externo/USB, nova tela Otimização (memória em espera e ajustes de jogo do Windows, com Restaurar originais) e nova tela Instalar apps (Chrome, Steam, Discord, 7-Zip, VLC e outros pelo winget).
