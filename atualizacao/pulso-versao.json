@@ -1,7 +1,7 @@
 {
-  "version": "2.21",
-  "sha256": "eb74f7a395815ad21a24bddb90687dc88eab1f08f42bb56632c7388181029d04",
-  "notes": "Saúde dos discos completa (setores ruins, erros, previsão de falha e veredito Bom/Atenção/Ruim), erros de hardware e quedas do driver de vídeo no teste de estabilidade, mini janela dos jogos personalizável, aviso ao conectar pendrive/HD externo/USB, nova tela Otimização (memória em espera e ajustes de jogo do Windows, com Restaurar originais) e nova tela Instalar apps (Chrome, Steam, Discord, 7-Zip, VLC e outros pelo winget).",
-  "date": "2026-12-18",
-  "sig": "Qo/xwyq7HlgEDNRls7sM58qb+DBI+php/MUxoRxFYsGhJcGzvR0P3/J+mt5NKzTksvlIkEhaAJl35DzjWu8XAA=="
+  "version": "2.22",
+  "sha256": "fdb3b66141e501d9c737954885721c1b0ed3a51850a5204329a124ae8a315636",
+  "notes": "Visão geral em 3D: o seu PC com lateral de vidro no centro, numa mesa com monitor, teclado, mouse e headset, nas cores do tema. As peças brilham conforme a temperatura, as ventoinhas giram conforme o uso e linhas ligam cada cartão à peça. Arraste para girar, role para entrar no PC peça por peça e clique numa peça para abrir os detalhes. Para sozinho durante jogos e com a janela minimizada; dá para desligar em Ajustes > Aparência.",
+  "date": "2026-12-20",
+  "sig": "G8ZQQYM1g2pH+qpAytyeuqusslV0RUBt6dnGWmpMSMtwyH5MvySxLTJKD0PgqoLYKdbstxtZBUz4syq7BzBGDg=="
 }

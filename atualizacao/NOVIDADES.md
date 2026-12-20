@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.22 — 20/12/2026
+
+- Visão geral em 3D: o seu PC com lateral de vidro no centro, numa mesa com monitor, teclado, mouse e headset, nas cores do tema. As peças brilham conforme a temperatura, as ventoinhas giram conforme o uso e linhas ligam cada cartão à peça. Arraste para girar, role para entrar no PC peça por peça e clique numa peça para abrir os detalhes. Para sozinho durante jogos e com a janela minimizada; dá para desligar em Ajustes > Aparência.
+
 # Pulso 2.21 — 18/12/2026
 
 - Saúde dos discos completa (setores ruins, erros, previsão de falha e veredito Bom/Atenção/Ruim), erros de hardware e quedas do driver de vídeo no teste de estabilidade, mini janela dos jogos personalizável, aviso ao conectar pendrive/HD externo/USB, nova tela Otimização (memória em espera e ajustes de jogo do Windows, com Restaurar originais) e nova tela Instalar apps (Chrome, Steam, Discord, 7-Zip, VLC e outros pelo winget).
