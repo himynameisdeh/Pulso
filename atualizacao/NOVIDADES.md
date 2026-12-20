@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.22.1 — 20/12/2026
+
+- 3D refeito: agora só o gabinete, no estilo panorâmico (aquário), com vidro na frente e na lateral sem coluna no canto, 3 ventoinhas embaixo, radiador com 3 ventoinhas na lateral, water cooler, placa de vídeo, memórias e SSD. Sem tremidas (peças que se sobrepunham e sombras que piscavam), luzes mais suaves e câmera de perto olhando cada peça pelo vidro.
+
 # Pulso 2.22 — 20/12/2026
 
 - Visão geral em 3D: o seu PC com lateral de vidro no centro, numa mesa com monitor, teclado, mouse e headset, nas cores do tema. As peças brilham conforme a temperatura, as ventoinhas giram conforme o uso e linhas ligam cada cartão à peça. Arraste para girar, role para entrar no PC peça por peça e clique numa peça para abrir os detalhes. Para sozinho durante jogos e com a janela minimizada; dá para desligar em Ajustes > Aparência.
