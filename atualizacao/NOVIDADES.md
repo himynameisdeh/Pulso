@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.22.2 — 23/12/2026
+
+- Corrige o Pulso ficando preso em "Lendo os componentes" ao abrir junto com o Windows: agora ele espera o Windows terminar de iniciar e mostra o andamento. O ícone perto do relógio aparece na hora, e a tarefa de iniciar com o Windows foi refeita (espera 15 s após o login, prioridade normal, abre na bateria e não fecha após 3 dias).
+
 # Pulso 2.22.1 — 20/12/2026
 
 - 3D refeito: agora só o gabinete, no estilo panorâmico (aquário), com vidro na frente e na lateral sem coluna no canto, 3 ventoinhas embaixo, radiador com 3 ventoinhas na lateral, water cooler, placa de vídeo, memórias e SSD. Sem tremidas (peças que se sobrepunham e sombras que piscavam), luzes mais suaves e câmera de perto olhando cada peça pelo vidro.
