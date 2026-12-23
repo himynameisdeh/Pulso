@@ -4,6 +4,10 @@
 
 - Se o Pulso já aberto estiver travado, abrir de novo fecha a cópia travada e abre uma nova (antes não acontecia nada). Inclui as correções da 2.22.2 para não travar ao iniciar com o Windows.
 
+**🇺🇸** If the Pulso that is already open is frozen, opening it again now closes the frozen copy and starts a new one (before, nothing happened). Includes the 2.22.2 fixes so it doesn't freeze when starting with Windows.
+
+**🇪🇸** Si el Pulso ya abierto está congelado, abrirlo de nuevo ahora cierra la copia congelada y abre una nueva (antes no pasaba nada). Incluye las correcciones de la 2.22.2 para que no se congele al iniciar con Windows.
+
 # Pulso 2.22.2 — 23/12/2026
 
 - Corrige o Pulso ficando preso em "Lendo os componentes" ao abrir junto com o Windows: agora ele espera o Windows terminar de iniciar e mostra o andamento. O ícone perto do relógio aparece na hora, e a tarefa de iniciar com o Windows foi refeita (espera 15 s após o login, prioridade normal, abre na bateria e não fecha após 3 dias).
