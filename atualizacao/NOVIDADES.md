@@ -4,6 +4,10 @@
 
 - Corrige o Pulso ficando preso em "Lendo os componentes" ao abrir junto com o Windows: agora ele espera o Windows terminar de iniciar e mostra o andamento. O ícone perto do relógio aparece na hora, e a tarefa de iniciar com o Windows foi refeita (espera 15 s após o login, prioridade normal, abre na bateria e não fecha após 3 dias).
 
+**🇺🇸** Fixes Pulso getting stuck on "Reading the computer's components" when it starts with Windows: it now waits for Windows to finish starting up and shows the progress. The tray icon appears right away, and the start-with-Windows task was rebuilt (waits 15 s after login, normal priority, starts on battery and no longer closes after 3 days).
+
+**🇪🇸** Corrige que Pulso se quedara atascado en "Leyendo los componentes" al abrirse junto con Windows: ahora espera a que Windows termine de iniciar y muestra el progreso. El icono junto al reloj aparece al instante, y la tarea de inicio con Windows se rehízo (espera 15 s tras iniciar sesión, prioridad normal, se abre con batería y ya no se cierra a los 3 días).
+
 # Pulso 2.22.1 — 20/12/2026
 
 - 3D refeito: agora só o gabinete, no estilo panorâmico (aquário), com vidro na frente e na lateral sem coluna no canto, 3 ventoinhas embaixo, radiador com 3 ventoinhas na lateral, water cooler, placa de vídeo, memórias e SSD. Sem tremidas (peças que se sobrepunham e sombras que piscavam), luzes mais suaves e câmera de perto olhando cada peça pelo vidro.
