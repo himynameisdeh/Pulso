@@ -4,6 +4,10 @@
 
 - Corrige de vez o Pulso ficando em "Lendo os componentes" ao ligar o PC: a tela começava a se montar antes de todos os arquivos carregarem (com o disco lento logo após ligar) e parava no meio. Agora ela espera tudo carregar e, se algo falhar, tenta de novo sozinha.
 
+**🇺🇸** Finally fixes Pulso getting stuck on "Reading the computer's components" after turning on the PC: the screen started building before all its files had loaded (the disk is slow right after boot) and stopped halfway. It now waits for everything to load and, if something fails, retries on its own.
+
+**🇪🇸** Corrige por fin que Pulso se quedara en "Leyendo los componentes" al encender el PC: la pantalla empezaba a armarse antes de que cargaran todos sus archivos (el disco va lento justo después de encender) y se detenía a medias. Ahora espera a que todo cargue y, si algo falla, lo vuelve a intentar sola.
+
 # Pulso 2.22.3 — 23/12/2026
 
 - Se o Pulso já aberto estiver travado, abrir de novo fecha a cópia travada e abre uma nova (antes não acontecia nada). Inclui as correções da 2.22.2 para não travar ao iniciar com o Windows.
