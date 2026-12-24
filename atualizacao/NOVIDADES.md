@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.22.4 — 24/12/2026
+
+- Corrige de vez o Pulso ficando em "Lendo os componentes" ao ligar o PC: a tela começava a se montar antes de todos os arquivos carregarem (com o disco lento logo após ligar) e parava no meio. Agora ela espera tudo carregar e, se algo falhar, tenta de novo sozinha.
+
 # Pulso 2.22.3 — 23/12/2026
 
 - Se o Pulso já aberto estiver travado, abrir de novo fecha a cópia travada e abre uma nova (antes não acontecia nada). Inclui as correções da 2.22.2 para não travar ao iniciar com o Windows.
