@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.24 — 28/12/2026
+
+- Visual novo, limpo, no estilo do Windows 11: fundo liso, cartões planos, sem brilhos nem efeitos, Ajustes em linhas como nas Configurações do Windows e Visão geral com números grandes e uma barra de uso. Todos os temas continuam, só com as cores. A janela agora lembra o tamanho, a posição e se estava maximizada (e não sai mais do modo maximizado ao abrir pelo ícone perto do relógio).
+
 # Pulso 2.23.1 — 27/12/2026
 
 - Corrige a tela piscando em Jogos (Gargalo) e em outras telas que se atualizam sozinhas: a animação de entrada dos cartões agora só roda ao trocar de tela.

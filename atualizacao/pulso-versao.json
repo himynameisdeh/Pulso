@@ -1,7 +1,7 @@
 {
-  "version": "2.23.1",
-  "sha256": "6ef0d51240225e8d710408e97997901d31cc07e5aca9cd56dcc0867234c0fe6b",
-  "notes": "Corrige a tela piscando em Jogos (Gargalo) e em outras telas que se atualizam sozinhas: a animação de entrada dos cartões agora só roda ao trocar de tela.",
-  "date": "2026-12-27",
-  "sig": "NacGZJgV0oAXUdgRP9GV8qCUZ+y7ZysTwd/mXgDbsekuYiZQooMim/hI4abYGvq/8oOtFfY7BblMp4pOuKp8Bw=="
+  "version": "2.24",
+  "sha256": "a775758dad96424e617d2bc40b97b7682be7b871bd4eb5c3e4efb604e0a2e7c4",
+  "notes": "Visual novo, limpo, no estilo do Windows 11: fundo liso, cartões planos, sem brilhos nem efeitos, Ajustes em linhas como nas Configurações do Windows e Visão geral com números grandes e uma barra de uso. Todos os temas continuam, só com as cores. A janela agora lembra o tamanho, a posição e se estava maximizada (e não sai mais do modo maximizado ao abrir pelo ícone perto do relógio).",
+  "date": "2026-12-28",
+  "sig": "mIANL10LpTDPcx7gD7jsRrIkhyKcgnBGnf1ZkjSl5kZsqX6AiZ8DB0HCUDnZ2eFzw1VtCy51kmILvH+S3XmcBw=="
 }
