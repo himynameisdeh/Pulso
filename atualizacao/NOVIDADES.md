@@ -4,6 +4,10 @@
 
 - Menu bem mais enxuto: 8 itens (Visão geral, Peças, Sensores, Jogos, Manutenção, Testes, Ficha do PC e Ajustes), com as telas de cada um em abas no topo. Ajustes também em abas, temas em bolinhas (com "Ver todos os temas"), e as opções detalhadas da mini janela e dos alertas recolhidas. A mini janela agora fica em Jogos, e o relatório em PDF na Ficha do PC.
 
+**🇺🇸** A much leaner menu: 8 items (Overview, Parts, Sensors, Games, Maintenance, Tests, PC Sheet and Settings), with each one's screens as tabs at the top. Settings is also split into tabs, themes show as small dots (with "See all themes"), and the detailed in-game overlay and alert options are tucked away. The in-game overlay now lives under Games, and the PDF report under PC Sheet.
+
+**🇪🇸** Un menú mucho más simple: 8 opciones (Vista general, Piezas, Sensores, Juegos, Mantenimiento, Pruebas, Ficha del PC y Ajustes), con las pantallas de cada una en pestañas arriba. Ajustes también en pestañas, temas en circulitos (con "Ver todos los temas"), y las opciones detalladas de la mini ventana y de las alertas recogidas. La mini ventana ahora está en Juegos, y el informe en PDF en la Ficha del PC.
+
 # Pulso 2.22.5 — 27/12/2026
 
 - A Visão geral volta a ser o painel de cartões, sem o PC em 3D. O Pulso também ficou mais leve.
