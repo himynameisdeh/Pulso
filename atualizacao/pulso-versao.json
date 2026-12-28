@@ -1,7 +1,7 @@
 {
-  "version": "2.22.4",
-  "sha256": "893c604c8d49e9daea2c1b2520eb93c2452e0dab0aca863e6aa097ef9685ea42",
-  "notes": "Corrige de vez o Pulso ficando em \"Lendo os componentes\" ao ligar o PC: a tela começava a se montar antes de todos os arquivos carregarem (com o disco lento logo após ligar) e parava no meio. Agora ela espera tudo carregar e, se algo falhar, tenta de novo sozinha.",
-  "date": "2026-12-24",
-  "sig": "YdWi8r2fMbT+44OSJJSQpb3CNBR/c5SujeTdVRIMl8Hm3uHB/IM9u/2HWqOdIvsEqTxhoYaMdgHhIXTCiZyGAg=="
+  "version": "2.22.5",
+  "sha256": "11f933ecdd0bd7127c45b22276fe04a48109aa9e20e0e801ddb6ffcb92e5416e",
+  "notes": "A Visão geral volta a ser o painel de cartões, sem o PC em 3D. O Pulso também ficou mais leve.",
+  "date": "2026-12-27",
+  "sig": "fZ9GGpPvC8aI7OcTAvoNgNjHOxnZjhaChLddLPnbezqArByNWN6NIT4GOPoAUk18u79gmNdb5RzOobdlkIZeDg=="
 }

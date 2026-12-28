@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.22.5 — 27/12/2026
+
+- A Visão geral volta a ser o painel de cartões, sem o PC em 3D. O Pulso também ficou mais leve.
+
 # Pulso 2.22.4 — 24/12/2026
 
 - Corrige de vez o Pulso ficando em "Lendo os componentes" ao ligar o PC: a tela começava a se montar antes de todos os arquivos carregarem (com o disco lento logo após ligar) e parava no meio. Agora ela espera tudo carregar e, se algo falhar, tenta de novo sozinha.
