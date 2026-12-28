@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.23 — 27/12/2026
+
+- Menu bem mais enxuto: 8 itens (Visão geral, Peças, Sensores, Jogos, Manutenção, Testes, Ficha do PC e Ajustes), com as telas de cada um em abas no topo. Ajustes também em abas, temas em bolinhas (com "Ver todos os temas"), e as opções detalhadas da mini janela e dos alertas recolhidas. A mini janela agora fica em Jogos, e o relatório em PDF na Ficha do PC.
+
 # Pulso 2.22.5 — 27/12/2026
 
 - A Visão geral volta a ser o painel de cartões, sem o PC em 3D. O Pulso também ficou mais leve.

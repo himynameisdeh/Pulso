@@ -1,7 +1,7 @@
 {
-  "version": "2.22.5",
-  "sha256": "11f933ecdd0bd7127c45b22276fe04a48109aa9e20e0e801ddb6ffcb92e5416e",
-  "notes": "A Visão geral volta a ser o painel de cartões, sem o PC em 3D. O Pulso também ficou mais leve.",
+  "version": "2.23",
+  "sha256": "c83d6cf304bf973b51b9abe2e3e66498c4d71a340a2604d9e8c33757834e4879",
+  "notes": "Menu bem mais enxuto: 8 itens (Visão geral, Peças, Sensores, Jogos, Manutenção, Testes, Ficha do PC e Ajustes), com as telas de cada um em abas no topo. Ajustes também em abas, temas em bolinhas (com \"Ver todos os temas\"), e as opções detalhadas da mini janela e dos alertas recolhidas. A mini janela agora fica em Jogos, e o relatório em PDF na Ficha do PC.",
   "date": "2026-12-27",
-  "sig": "fZ9GGpPvC8aI7OcTAvoNgNjHOxnZjhaChLddLPnbezqArByNWN6NIT4GOPoAUk18u79gmNdb5RzOobdlkIZeDg=="
+  "sig": "fDFihsounGdMQsufTT8uMiTUoXAaZZy1gEfc9UwWeGgXEv4pCBruy+hc9mnPUKBd5NgfAhVNxBNRHkz2lJSiAw=="
 }
