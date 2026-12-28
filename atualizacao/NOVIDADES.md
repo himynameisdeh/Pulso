@@ -4,6 +4,10 @@
 
 - Visual novo, limpo, no estilo do Windows 11: fundo liso, cartões planos, sem brilhos nem efeitos, Ajustes em linhas como nas Configurações do Windows e Visão geral com números grandes e uma barra de uso. Todos os temas continuam, só com as cores. A janela agora lembra o tamanho, a posição e se estava maximizada (e não sai mais do modo maximizado ao abrir pelo ícone perto do relógio).
 
+**🇺🇸** A new, clean look in the style of Windows 11: plain background, flat cards, no glows or effects, Settings laid out in rows like Windows Settings, and an Overview with big numbers and a usage bar. All themes stay, now just as color schemes. The window now remembers its size, position and whether it was maximized (and no longer leaves maximized mode when opened from the tray icon).
+
+**🇪🇸** Un aspecto nuevo y limpio al estilo de Windows 11: fondo liso, tarjetas planas, sin brillos ni efectos, Ajustes en filas como en la Configuración de Windows y una Vista general con números grandes y una barra de uso. Todos los temas siguen, ahora solo con sus colores. La ventana ahora recuerda su tamaño, posición y si estaba maximizada (y ya no sale del modo maximizado al abrirla desde el icono junto al reloj).
+
 # Pulso 2.23.1 — 27/12/2026
 
 - Corrige a tela piscando em Jogos (Gargalo) e em outras telas que se atualizam sozinhas: a animação de entrada dos cartões agora só roda ao trocar de tela.
