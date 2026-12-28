@@ -4,6 +4,10 @@
 
 - A Visão geral volta a ser o painel de cartões, sem o PC em 3D. O Pulso também ficou mais leve.
 
+**🇺🇸** The Overview goes back to the card dashboard, without the 3D PC. Pulso is also lighter.
+
+**🇪🇸** La Vista general vuelve a ser el panel de tarjetas, sin el PC en 3D. Pulso también es más ligero.
+
 # Pulso 2.22.4 — 24/12/2026
 
 - Corrige de vez o Pulso ficando em "Lendo os componentes" ao ligar o PC: a tela começava a se montar antes de todos os arquivos carregarem (com o disco lento logo após ligar) e parava no meio. Agora ela espera tudo carregar e, se algo falhar, tenta de novo sozinha.
