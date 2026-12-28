@@ -1,5 +1,9 @@
 # Novidades · What's new · Novedades
 
+# Pulso 2.23.1 — 27/12/2026
+
+- Corrige a tela piscando em Jogos (Gargalo) e em outras telas que se atualizam sozinhas: a animação de entrada dos cartões agora só roda ao trocar de tela.
+
 # Pulso 2.23 — 27/12/2026
 
 - Menu bem mais enxuto: 8 itens (Visão geral, Peças, Sensores, Jogos, Manutenção, Testes, Ficha do PC e Ajustes), com as telas de cada um em abas no topo. Ajustes também em abas, temas em bolinhas (com "Ver todos os temas"), e as opções detalhadas da mini janela e dos alertas recolhidas. A mini janela agora fica em Jogos, e o relatório em PDF na Ficha do PC.

@@ -1,7 +1,7 @@
 {
-  "version": "2.23",
-  "sha256": "c83d6cf304bf973b51b9abe2e3e66498c4d71a340a2604d9e8c33757834e4879",
-  "notes": "Menu bem mais enxuto: 8 itens (Visão geral, Peças, Sensores, Jogos, Manutenção, Testes, Ficha do PC e Ajustes), com as telas de cada um em abas no topo. Ajustes também em abas, temas em bolinhas (com \"Ver todos os temas\"), e as opções detalhadas da mini janela e dos alertas recolhidas. A mini janela agora fica em Jogos, e o relatório em PDF na Ficha do PC.",
+  "version": "2.23.1",
+  "sha256": "6ef0d51240225e8d710408e97997901d31cc07e5aca9cd56dcc0867234c0fe6b",
+  "notes": "Corrige a tela piscando em Jogos (Gargalo) e em outras telas que se atualizam sozinhas: a animação de entrada dos cartões agora só roda ao trocar de tela.",
   "date": "2026-12-27",
-  "sig": "fDFihsounGdMQsufTT8uMiTUoXAaZZy1gEfc9UwWeGgXEv4pCBruy+hc9mnPUKBd5NgfAhVNxBNRHkz2lJSiAw=="
+  "sig": "NacGZJgV0oAXUdgRP9GV8qCUZ+y7ZysTwd/mXgDbsekuYiZQooMim/hI4abYGvq/8oOtFfY7BblMp4pOuKp8Bw=="
 }
